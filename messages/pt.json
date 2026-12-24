@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Arthur — AI Engineering Studio",
+    "description": "Agentes inteligentes, integrações MCP e automação de IA para transformar ideias em software de produção."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Serviços",
+    "solutions": "Soluções",
+    "about": "Sobre",
+    "contact": "Contato",
+    "cta": "Let's Talk"
+  },
+  "hero": {
+    "badge": "AI ENGINEERING STUDIO",
+    "eyebrow": "Arthur",
+    "headlineLine1": "Engineering Intelligence.",
+    "headlineLine2": "Building What's Next.",
+    "subheadline": "Transformamos inteligência artificial em soluções reais. Desenvolvemos agentes inteligentes, integrações, sistemas personalizados e experiências tecnológicas que impulsionam negócios.",
+    "ctaPrimary": "Explore Our Services",
+    "ctaSecondary": "Let's Build Something"
+  },
+  "whatWeDo": {
+    "title": "Intelligence meets engineering.",
+    "subtitle": "Não apenas implementamos IA. Projetamos, desenvolvemos e integramos soluções inteligentes que resolvem problemas reais.",
+    "services": [
+      {
+        "title": "Custom AI Solutions",
+        "description": "Desenvolvimento de inteligências artificiais personalizadas para empresas.",
+        "bullets": ["Agentes inteligentes", "Sistemas multiagentes", "Assistentes corporativos", "RAG e bases de conhecimento", "Copilotos empresariais"]
+      },
+      {
+        "title": "MCP Engineering",
+        "description": "Conectamos inteligências artificiais a ferramentas, sistemas e dados por meio do Model Context Protocol.",
+        "bullets": ["Desenvolvimento de MCP Servers", "Integrações personalizadas", "MCP para sistemas empresariais", "Ferramentas para agentes", "Arquitetura e segurança MCP"]
+      },
+      {
+        "title": "AI Automation",
+        "description": "Automatizamos processos empresariais utilizando inteligência artificial.",
+        "bullets": ["Workflows inteligentes", "Automação de processos", "Integrações entre sistemas", "Agentes autônomos", "Processamento inteligente de informações"]
+      },
+      {
+        "title": "Vibe Coding Engineering",
+        "description": "Ajudamos desenvolvedores e empreendedores a transformar aplicações criadas com IA em produtos profissionais.",
+        "bullets": ["Arquitetura de software", "Code review", "Refatoração", "Backend engineering", "Database engineering", "Segurança e escalabilidade", "Preparação para produção"]
+      },
+      {
+        "title": "AI Integration",
+        "description": "Integramos inteligência artificial ao ecossistema tecnológico das empresas.",
+        "bullets": ["APIs de IA", "Integrações com ERPs", "Integrações com CRMs", "Sistemas legados", "Bancos de dados", "Plataformas corporativas"]
+      },
+      {
+        "title": "AI Product Development",
+        "description": "Desenvolvimento de produtos digitais com inteligência artificial.",
+        "bullets": ["Aplicações SaaS", "MVPs", "Plataformas inteligentes", "Produtos baseados em LLMs", "Aplicações com agentes"]
+      }
+    ]
+  },
+  "mcp": {
+    "title": "Connect AI to everything.",
+    "description": "Desenvolvemos a infraestrutura que permite às inteligências artificiais interagir com ferramentas, sistemas, APIs e dados empresariais.",
+    "flow": ["AI Agent", "MCP Client", "MCP Server", "Enterprise Tools"],
+    "integrationsLabel": "Integrações que já construímos",
+    "integrations": ["PostgreSQL", "GitHub", "Slack", "Google Workspace", "CRMs", "ERPs", "APIs proprietárias"],
+    "note": "Desenvolvemos integrações personalizadas e seguras, sob medida para cada stack."
+  },
+  "vibeCoding": {
+    "title": "From AI-generated code to production-ready software.",
+    "description": "Você tem a ideia. A IA ajuda a construir. Nós garantimos que sua aplicação tenha arquitetura, qualidade, segurança e escalabilidade.",
+    "problemsLabel": "Problemas que resolvemos",
+    "problems": ["Código desorganizado", "Arquitetura inadequada", "Problemas de performance", "Falhas de segurança", "Banco de dados mal estruturado", "Ausência de testes", "Dificuldade de deploy", "Problemas de escalabilidade"],
+    "toolsLabel": "Compatível com",
+    "tools": ["Cursor", "Claude Code", "OpenAI Codex", "Lovable", "Bolt", "Replit"],
+    "cta": "Let's make your app production-ready."
+  },
+  "customAI": {
+    "title": "Your business deserves its own intelligence.",
+    "description": "Criamos inteligências artificiais especializadas, treinadas para trabalhar com o contexto, os dados, os processos e as necessidades específicas de cada empresa.",
+    "examplesLabel": "Exemplos de aplicação",
+    "examples": ["AI Sales Assistant", "AI Financial Assistant", "AI Legal Assistant", "AI Customer Support", "AI Business Intelligence", "AI Operations Assistant", "AI Knowledge Assistant"]
+  },
+  "howWeWork": {
+    "title": "From idea to intelligent systems.",
+    "steps": [
+      { "number": "01", "title": "Discover", "description": "Entendemos o negócio, identificamos oportunidades e mapeamos processos." },
+      { "number": "02", "title": "Architect", "description": "Projetamos a arquitetura tecnológica e definimos a estratégia de implementação." },
+      { "number": "03", "title": "Engineer", "description": "Desenvolvemos, integramos, testamos e validamos a solução." },
+      { "number": "04", "title": "Evolve", "description": "Monitoramos, otimizamos e evoluímos continuamente os sistemas." }
+    ]
+  },
+  "stack": {
+    "title": "Built with modern technology.",
+    "categories": [
+      { "name": "AI & LLMs", "items": ["OpenAI", "Anthropic", "Gemini"] },
+      { "name": "AI Frameworks", "items": ["LangGraph", "LangChain", "OpenAI Agents SDK"] },
+      { "name": "Protocols", "items": ["Model Context Protocol (MCP)"] },
+      { "name": "Development", "items": ["Python", "TypeScript", "Node.js", "React", "Next.js"] },
+      { "name": "Infrastructure", "items": ["AWS", "Docker", "PostgreSQL", "Redis"] },
+      { "name": "Automation", "items": ["n8n"] }
+    ]
+  },
+  "finalCta": {
+    "headline": "Let's build the next generation of intelligent software.",
+    "text": "Tem um desafio tecnológico, uma ideia ou um processo que poderia ser transformado com inteligência artificial? Vamos conversar.",
+    "button": "Start a Project"
+  },
+  "contact": {
+    "title": "Start a Project",
+    "subtitle": "Conte seu desafio e a gente te mostra o caminho.",
+    "fields": {
+      "name": "Nome",
+      "email": "E-mail",
+      "company": "Empresa",
+      "projectType": "Tipo de projeto",
+      "description": "Descrição do desafio"
+    },
+    "submit": "Enviar",
+    "mailSubject": "Novo projeto — contato pelo site"
+  },
+  "footer": {
+    "description": "Arthur é um AI Engineering Studio: agentes inteligentes, integrações MCP e automação para transformar ideias em software de produção.",
+    "navTitle": "Navegação",
+    "servicesTitle": "Serviços",
+    "contactTitle": "Contato",
+    "email": "contato@arthur.dev",
+    "copyright": "Todos os direitos reservados."
+  }
+}
